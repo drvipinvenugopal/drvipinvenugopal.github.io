@@ -129,6 +129,16 @@ main p,.themes li,.pubs li,details li{text-align:justify;text-justify:inter-word
 .phd-card p.phd-status{font-family:var(--sans);font-size:.85rem;color:var(--muted);margin:.7rem 0 0;line-height:1.45}
 .phd-status strong{color:var(--ink);font-weight:600}
 @media (max-width:760px){.phd-grid{grid-template-columns:1fr}}
+/* Invited talks */
+.talks-wrap{overflow-x:auto;margin:0 0 .5rem;-webkit-overflow-scrolling:touch}
+table.talks{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.95rem}
+table.talks caption{caption-side:top;text-align:left;font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-bottom:.6rem}
+table.talks th,table.talks td{padding:.65rem .9rem;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+table.talks thead th{font-weight:600;color:var(--muted);font-size:.82rem;text-transform:uppercase;letter-spacing:.03em;border-bottom:1px solid var(--ink)}
+table.talks tbody tr:last-child td{border-bottom:0}
+table.talks td:first-child,table.talks th:first-child{padding-right:.4rem;white-space:nowrap;color:var(--muted)}
+table.talks td:nth-child(2){white-space:nowrap}
+@media (max-width:560px){table.talks{font-size:.88rem}table.talks th,table.talks td{padding:.5rem .6rem}}
 /* Download CV button */
 .cv-row{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;margin:1.25rem 0 0}
 .cv-btn{font-family:var(--sans);font-size:.95rem;font-weight:500;background:var(--accent);color:var(--paper);border:1px solid var(--accent);padding:.55rem 1.1rem;border-radius:6px;cursor:pointer}
@@ -257,7 +267,9 @@ dialog.cite-dialog::backdrop{background:rgba(10,15,22,.55)}
   h2{font-size:1.35rem;margin-bottom:.7rem;break-after:avoid;page-break-after:avoid}
   h3{break-after:avoid;page-break-after:avoid}
   .portrait{width:6.5rem;height:6.5rem}
-  .pubs li,.phd-card,.timeline li,details,.scholar{break-inside:avoid;page-break-inside:avoid}
+  .pubs li,.phd-card,.timeline li,details,.scholar,table.talks tr{break-inside:avoid;page-break-inside:avoid}
+  table.talks{font-size:.85rem}
+  table.talks th,table.talks td{padding:.3rem .5rem}
   .pubs li{padding:.55rem 0 .55rem .3rem;font-size:.95rem}
   .phd-grid{gap:.8rem}
   .phd-card{padding:.8rem;border:1px solid var(--rule)}
@@ -283,6 +295,7 @@ dialog.cite-dialog::backdrop{background:rgba(10,15,22,.55)}
           <li><a href="#chapters">Book chapters</a></li>
           <li><a href="#patent">Patent</a></li>
           <li><a href="#students">Doctoral students</a></li>
+          <li><a href="#talks">Invited talks</a></li>
           <li><a href="#service">Peer review</a></li>
           <li><a href="#background">Education and experience</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -422,6 +435,19 @@ dialog.cite-dialog::backdrop{background:rgba(10,15,22,.55)}
           <p class="phd-status"><strong>Now:</strong> coursework. <strong>Next:</strong> comprehensive examination.</p>
         </li>
       </ul>
+    </section>
+
+    <section id="talks">
+      <h2>Invited talks</h2>
+      <p>Resource-person talks and faculty development programmes. Slides and notebooks for these are collected in the <a href="https://github.com/VipinBioLab/Invited-Talk" target="_blank" rel="noopener">Invited-Talk</a> repository.</p>
+      <div class="talks-wrap">
+      <table class="talks">
+        <thead>
+          <tr><th>#</th><th>Date</th><th>Event</th><th>Host</th></tr>
+        </thead>
+        <tbody id="talks-body"><tr><td colspan="4" class="loading">Loading talks&hellip;</td></tr></tbody>
+      </table>
+      </div>
     </section>
 
     <section id="service">
@@ -718,6 +744,48 @@ fetch('scholar.json', { cache: 'no-cache' })
       if (bl) render(bl, d.chapters, 'b', 'chapter');
     })
     .catch(function(){ fail(jl); fail(cl); if (bl) fail(bl); });
+})();
+
+/* Invited talks: built from talks.json. To add a talk, add one entry there. */
+(function(){
+  var tb = document.getElementById('talks-body');
+  if (!tb) return;
+  function cell(text){ var td = document.createElement('td'); td.textContent = text; return td; }
+  function hostCell(x){
+    var td = document.createElement('td');
+    if (x.hostUrl){
+      var a = document.createElement('a'); a.href = x.hostUrl; a.target = '_blank'; a.rel = 'noopener'; a.textContent = x.host || '';
+      td.appendChild(a);
+    } else {
+      td.textContent = x.host || '';
+    }
+    return td;
+  }
+  fetch('talks.json', { cache: 'no-cache' })
+    .then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(list){
+      tb.textContent = '';
+      if (!list || !list.length){
+        var td = document.createElement('td'); td.colSpan = 4; td.className = 'loading';
+        td.textContent = 'No invited talks listed yet.';
+        var tr = document.createElement('tr'); tr.appendChild(td); tb.appendChild(tr);
+        return;
+      }
+      list.forEach(function(x, i){
+        var tr = document.createElement('tr');
+        tr.appendChild(cell(String(i + 1)));
+        tr.appendChild(cell(x.date || ''));
+        tr.appendChild(cell(x.event || ''));
+        tr.appendChild(hostCell(x));
+        tb.appendChild(tr);
+      });
+    })
+    .catch(function(){
+      tb.textContent = '';
+      var td = document.createElement('td'); td.colSpan = 4; td.className = 'loading';
+      td.textContent = 'The talks list could not be loaded. Please reload the page.';
+      var tr = document.createElement('tr'); tr.appendChild(td); tb.appendChild(tr);
+    });
 })();
 
 </script>
