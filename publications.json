@@ -1,4 +1,23 @@
 {
+  "authors": [
+    "Siju K. S.",
+    "Vipin Venugopal",
+    "Mithun Kumar Kar",
+    "Jayakrishnan Anandakrishnan"
+  ],
+  "title": "saga-activation: A Python package for Spatially Adaptive Gated Activation in convolutional neural networks",
+  "venue": "Software Impacts",
+  "detail": "vol. 30, art. 100870, December 2026",
+  "tags": ["Scopus"],
+  "doi": "10.1016/j.simpa.2026.100870",
+  "code": "https://github.com/sijuswamyresearch/saga-activation",
+  "cite": {
+    "key": "S2026_saga_activation",
+    "bib": "@article{S2026_saga_activation,\n  author  = {S., Siju K. and Venugopal, Vipin and Kar, Mithun Kumar and Anandakrishnan, Jayakrishnan},\n  title   = {{saga-activation: A Python package for Spatially Adaptive Gated Activation in convolutional neural networks}},\n  journal = {Software Impacts},\n  volume  = {30},\n  pages   = {100870},\n  year    = {2026},\n  doi     = {10.1016/j.simpa.2026.100870},\n  url     = {https://doi.org/10.1016/j.simpa.2026.100870}\n}",
+    "txt": "Siju K. S., Vipin Venugopal, Mithun Kumar Kar, and Jayakrishnan Anandakrishnan, \"saga-activation: A Python package for Spatially Adaptive Gated Activation in convolutional neural networks,\" Software Impacts, vol. 30, art. no. 100870, 2026, doi: 10.1016/j.simpa.2026.100870."
+  }
+},
+{
   "journals": [
     {
   "authors": [
