@@ -1,4 +1,6 @@
 {
+  "journals": [
+    {
   "authors": [
     "Siju K. S.",
     "Vipin Venugopal",
@@ -17,9 +19,7 @@
     "txt": "Siju K. S., Vipin Venugopal, Mithun Kumar Kar, and Jayakrishnan Anandakrishnan, \"saga-activation: A Python package for Spatially Adaptive Gated Activation in convolutional neural networks,\" Software Impacts, vol. 30, art. no. 100870, 2026, doi: 10.1016/j.simpa.2026.100870."
   }
 },
-{
-  "journals": [
-    {
+  {
   "authors": [
     "Siju K. S.",
     "Vipin Venugopal",
