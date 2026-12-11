@@ -1,63 +1,69 @@
-
+{
   "journals": [
     {
-  "authors": [
-    "Siju K. S.",
-    "Vipin Venugopal",
-    "Mithun Kumar Kar",
-    "Jayakrishnan Anandakrishnan"
-  ],
-  "title": "saga-activation: A Python package for Spatially Adaptive Gated Activation in convolutional neural networks",
-  "venue": "Software Impacts",
-  "detail": "vol. 30, art. 100870, December 2026",
-  "tags": ["Scopus"],
-  "doi": "10.1016/j.simpa.2026.100870",
-  "code": "https://github.com/sijuswamyresearch/saga-activation",
-  "cite": {
-    "key": "S2026_saga_activation",
-    "bib": "@article{S2026_saga_activation,\n  author  = {S., Siju K. and Venugopal, Vipin and Kar, Mithun Kumar and Anandakrishnan, Jayakrishnan},\n  title   = {{saga-activation: A Python package for Spatially Adaptive Gated Activation in convolutional neural networks}},\n  journal = {Software Impacts},\n  volume  = {30},\n  pages   = {100870},\n  year    = {2026},\n  doi     = {10.1016/j.simpa.2026.100870},\n  url     = {https://doi.org/10.1016/j.simpa.2026.100870}\n}",
-    "txt": "Siju K. S., Vipin Venugopal, Mithun Kumar Kar, and Jayakrishnan Anandakrishnan, \"saga-activation: A Python package for Spatially Adaptive Gated Activation in convolutional neural networks,\" Software Impacts, vol. 30, art. no. 100870, 2026, doi: 10.1016/j.simpa.2026.100870."
-  }
-},
-  {
-  "authors": [
-    "Siju K. S.",
-    "Vipin Venugopal",
-    "Mithun Kumar Kar",
-    "Malaya Kumar Nath"
-  ],
-  "title": "An empirical benchmark of activation functions for medical image restoration networks",
-  "venue": "Discover Artificial Intelligence",
-  "detail": "vol. 6, art. 1665, October 2026",
-  "tags": ["Scopus Q1"],
-  "doi": "10.1007/s44163-026-02265-1",
-  "code": "https://github.com/sijuswamyresearch/AFS-Survey",
-  "cite": {
-    "key": "S2026_activation_functions",
-    "bib": "@article{S2026_activation_functions,\n  author = {S., Siju K. and Venugopal, Vipin and Kar, Mithun Kumar and Nath, Malaya Kumar},\n  title = {{An empirical benchmark of activation functions for medical image restoration networks}},\n  journal = {Discover Artificial Intelligence},\n  volume = {6},\n  pages = {1665},\n  year = {2026},\n  doi = {10.1007/s44163-026-02265-1},\n  url = {https://doi.org/10.1007/s44163-026-02265-1}\n}",
-    "txt": "Siju K. S., Vipin Venugopal, Mithun Kumar Kar, and Malaya Kumar Nath, \"An empirical benchmark of activation functions for medical image restoration networks,\" Discover Artificial Intelligence, vol. 6, art. no. 1665, 2026, doi: 10.1007/s44163-026-02265-1."
-  }
-},
+      "authors": [
+        "Siju K. S.",
+        "Vipin Venugopal",
+        "Mithun Kumar Kar",
+        "Jayakrishnan Anandakrishnan"
+      ],
+      "title": "saga-activation: A Python package for Spatially Adaptive Gated Activation in convolutional neural networks",
+      "venue": "Software Impacts",
+      "detail": "vol. 30, art. 100870, December 2026",
+      "tags": [
+        "Scopus"
+      ],
+      "doi": "10.1016/j.simpa.2026.100870",
+      "code": "https://github.com/sijuswamyresearch/saga-activation",
+      "cite": {
+        "key": "S2026_saga_activation",
+        "bib": "@article{S2026_saga_activation,\n  author  = {S., Siju K. and Venugopal, Vipin and Kar, Mithun Kumar and Anandakrishnan, Jayakrishnan},\n  title   = {{saga-activation: A Python package for Spatially Adaptive Gated Activation in convolutional neural networks}},\n  journal = {Software Impacts},\n  volume  = {30},\n  pages   = {100870},\n  year    = {2026},\n  doi     = {10.1016/j.simpa.2026.100870},\n  url     = {https://doi.org/10.1016/j.simpa.2026.100870}\n}",
+        "txt": "Siju K. S., Vipin Venugopal, Mithun Kumar Kar, and Jayakrishnan Anandakrishnan, \"saga-activation: A Python package for Spatially Adaptive Gated Activation in convolutional neural networks,\" Software Impacts, vol. 30, art. no. 100870, 2026, doi: 10.1016/j.simpa.2026.100870."
+      }
+    },
     {
-  "authors": [
-    "Vipin Venugopal",
-    "Malaya Kumar Nath",
-    "Justin Joseph",
-    "V.R. Simi",
-    "Anoop B.N."
-  ],
-  "title": "GISR-Net: An image-to-scalar regressor for quality assessment of illumination correction in dermatological macro-photographs",
-  "venue": "Informatics in Medicine Unlocked",
-  "detail": "vol. 66, art. 101826, October 2026",
-  "tags": ["Scopus Q1"],
-  "doi": "10.1016/j.imu.2026.101826",
-   "code": "https://github.com/VipinBioLab/GISR-Net",
-  "cite": {
-    "key": "Venugopal_gisrnet",
-    "bib": "@article{Venugopal_gisrnet,\n  author = {Venugopal, Vipin and Nath, Malaya Kumar and Joseph, Justin and Simi, V.R. and Anoop, B.N.},\n  title = {{GISR-Net: An image-to-scalar regressor for quality assessment of illumination correction in dermatological macro-photographs}},\n  journal = {Informatics in Medicine Unlocked},\n  volume = {66},\n  pages = {101826},\n  month = oct,\n  year = {2026},\n  issn = {2352-9148},\n  doi = {10.1016/j.imu.2026.101826},\n  url = {https://www.sciencedirect.com/science/article/pii/S2352914826000973}\n}",
-    "txt": "Vipin Venugopal, Malaya Kumar Nath, Justin Joseph, V.R. Simi and Anoop B.N., \"GISR-Net: An image-to-scalar regressor for quality assessment of illumination correction in dermatological macro-photographs,\" Informatics in Medicine Unlocked, vol. 66, pp. 101826, Oct. 2026, doi: 10.1016/j.imu.2026.101826."
-  }
-},
+      "authors": [
+        "Siju K. S.",
+        "Vipin Venugopal",
+        "Mithun Kumar Kar",
+        "Malaya Kumar Nath"
+      ],
+      "title": "An empirical benchmark of activation functions for medical image restoration networks",
+      "venue": "Discover Artificial Intelligence",
+      "detail": "vol. 6, art. 1665, October 2026",
+      "tags": [
+        "Scopus Q1"
+      ],
+      "doi": "10.1007/s44163-026-02265-1",
+      "code": "https://github.com/sijuswamyresearch/AFS-Survey",
+      "cite": {
+        "key": "S2026_activation_functions",
+        "bib": "@article{S2026_activation_functions,\n  author = {S., Siju K. and Venugopal, Vipin and Kar, Mithun Kumar and Nath, Malaya Kumar},\n  title = {{An empirical benchmark of activation functions for medical image restoration networks}},\n  journal = {Discover Artificial Intelligence},\n  volume = {6},\n  pages = {1665},\n  year = {2026},\n  doi = {10.1007/s44163-026-02265-1},\n  url = {https://doi.org/10.1007/s44163-026-02265-1}\n}",
+        "txt": "Siju K. S., Vipin Venugopal, Mithun Kumar Kar, and Malaya Kumar Nath, \"An empirical benchmark of activation functions for medical image restoration networks,\" Discover Artificial Intelligence, vol. 6, art. no. 1665, 2026, doi: 10.1007/s44163-026-02265-1."
+      }
+    },
+    {
+      "authors": [
+        "Vipin Venugopal",
+        "Malaya Kumar Nath",
+        "Justin Joseph",
+        "V.R. Simi",
+        "Anoop B.N."
+      ],
+      "title": "GISR-Net: An image-to-scalar regressor for quality assessment of illumination correction in dermatological macro-photographs",
+      "venue": "Informatics in Medicine Unlocked",
+      "detail": "vol. 66, art. 101826, October 2026",
+      "tags": [
+        "Scopus Q1"
+      ],
+      "doi": "10.1016/j.imu.2026.101826",
+      "code": "https://github.com/VipinBioLab/GISR-Net",
+      "cite": {
+        "key": "Venugopal_gisrnet",
+        "bib": "@article{Venugopal_gisrnet,\n  author = {Venugopal, Vipin and Nath, Malaya Kumar and Joseph, Justin and Simi, V.R. and Anoop, B.N.},\n  title = {{GISR-Net: An image-to-scalar regressor for quality assessment of illumination correction in dermatological macro-photographs}},\n  journal = {Informatics in Medicine Unlocked},\n  volume = {66},\n  pages = {101826},\n  month = oct,\n  year = {2026},\n  issn = {2352-9148},\n  doi = {10.1016/j.imu.2026.101826},\n  url = {https://www.sciencedirect.com/science/article/pii/S2352914826000973}\n}",
+        "txt": "Vipin Venugopal, Malaya Kumar Nath, Justin Joseph, V.R. Simi and Anoop B.N., \"GISR-Net: An image-to-scalar regressor for quality assessment of illumination correction in dermatological macro-photographs,\" Informatics in Medicine Unlocked, vol. 66, pp. 101826, Oct. 2026, doi: 10.1016/j.imu.2026.101826."
+      }
+    },
     {
       "authors": [
         "Manan Mathur",
@@ -387,26 +393,26 @@
   ],
   "conferences": [
     {
-  "authors": [
-    "Anerud Thiyagarajan",
-    "Giri Prasath R.",
-    "Kishor S.",
-    "Vipin Venugopal"
-  ],
-  "title": "A Hybrid CNN-Mamba and Ensemble Deep Learning Framework for Mycological Diagnosis from Microscopic Fungal Images",
-  "venue": "IEEE RECCAP 2026",
-  "detail": "IIT Palakkad, India, 2026, pp. 1-6",
-  "tags": [
-    "IEEE Xplore",
-    "Scopus"
-  ],
-  "doi": "10.1109/RECCAP69368.2026.11724105",
-  "cite": {
-    "key": "thiyagarajan2026reccap",
-    "bib": "@inproceedings{thiyagarajan2026reccap,\n  author = {Thiyagarajan, Anerud and Prasath, Giri R. and Kishor, S. and Venugopal, Vipin},\n  title = {{A Hybrid CNN-Mamba and Ensemble Deep Learning Framework for Mycological Diagnosis from Microscopic Fungal Images}},\n  booktitle = {2026 IEEE International Conference on Recent Advances in Electronics, Communication, Computing, Automation and Power (RECCAP)},\n  address = {Palakkad, India},\n  pages = {1--6},\n  year = {2026},\n  doi = {10.1109/RECCAP69368.2026.11724105},\n  url = {https://doi.org/10.1109/RECCAP69368.2026.11724105}\n}",
-    "txt": "A. Thiyagarajan, G. P. R, K. S, and V. Venugopal, \"A Hybrid CNN-Mamba and Ensemble Deep Learning Framework for Mycological Diagnosis from Microscopic Fungal Images,\" 2026 IEEE International Conference on Recent Advances in Electronics, Communication, Computing, Automation and Power (RECCAP), Palakkad, India, 2026, pp. 1-6, doi: 10.1109/RECCAP69368.2026.11724105."
-  }
-},
+      "authors": [
+        "Anerud Thiyagarajan",
+        "Giri Prasath R.",
+        "Kishor S.",
+        "Vipin Venugopal"
+      ],
+      "title": "A Hybrid CNN-Mamba and Ensemble Deep Learning Framework for Mycological Diagnosis from Microscopic Fungal Images",
+      "venue": "IEEE RECCAP 2026",
+      "detail": "IIT Palakkad, India, 2026, pp. 1-6",
+      "tags": [
+        "IEEE Xplore",
+        "Scopus"
+      ],
+      "doi": "10.1109/RECCAP69368.2026.11724105",
+      "cite": {
+        "key": "thiyagarajan2026reccap",
+        "bib": "@inproceedings{thiyagarajan2026reccap,\n  author = {Thiyagarajan, Anerud and Prasath, Giri R. and Kishor, S. and Venugopal, Vipin},\n  title = {{A Hybrid CNN-Mamba and Ensemble Deep Learning Framework for Mycological Diagnosis from Microscopic Fungal Images}},\n  booktitle = {2026 IEEE International Conference on Recent Advances in Electronics, Communication, Computing, Automation and Power (RECCAP)},\n  address = {Palakkad, India},\n  pages = {1--6},\n  year = {2026},\n  doi = {10.1109/RECCAP69368.2026.11724105},\n  url = {https://doi.org/10.1109/RECCAP69368.2026.11724105}\n}",
+        "txt": "A. Thiyagarajan, G. P. R, K. S, and V. Venugopal, \"A Hybrid CNN-Mamba and Ensemble Deep Learning Framework for Mycological Diagnosis from Microscopic Fungal Images,\" 2026 IEEE International Conference on Recent Advances in Electronics, Communication, Computing, Automation and Power (RECCAP), Palakkad, India, 2026, pp. 1-6, doi: 10.1109/RECCAP69368.2026.11724105."
+      }
+    },
     {
       "authors": [
         "Simi V.R.",
@@ -475,8 +481,9 @@
       "venue": "SocProS 2025",
       "detail": "IIT Roorkee, 24-26 February 2025",
       "tags": [
-    "Springer",
-    "Scopus"],
+        "Springer",
+        "Scopus"
+      ],
       "doi": "10.1007/978-981-95-4831-6_23",
       "cite": {
         "key": "simi2025socpros",
@@ -495,8 +502,9 @@
       "venue": "ICMC 2025",
       "detail": "IIT Bhilai, 9-11 January 2025",
       "tags": [
-    "Springer",
-    "Scopus"],
+        "Springer",
+        "Scopus"
+      ],
       "doi": "10.1007/978-981-96-6351-4_21",
       "cite": {
         "key": "simi2025icmc",
@@ -515,8 +523,9 @@
       "venue": "ICIM 2024",
       "detail": "Robinson College, University of Cambridge, 8-10 March 2024",
       "tags": [
-    "Springer",
-    "Scopus"],
+        "Springer",
+        "Scopus"
+      ],
       "doi": "10.1007/978-3-031-64359-0_30",
       "cite": {
         "key": "chetty2024icim",
@@ -537,8 +546,9 @@
       "venue": "ICCISc 2021",
       "detail": "Govt. Engineering College Idukki, 16-18 June 2021, pp. 1-8",
       "tags": [
-    "IEEE Xplore",
-    "Scopus"],
+        "IEEE Xplore",
+        "Scopus"
+      ],
       "doi": "10.1109/ICCISc52257.2021.9484861",
       "cite": {
         "key": "vipin2021iccisc",
@@ -557,8 +567,9 @@
       "venue": "CoCoNet 2015",
       "detail": "IITMK Trivandrum, 16-19 December 2015, pp. 670-674",
       "tags": [
-    "IEEE Xplore",
-    "Scopus"],
+        "IEEE Xplore",
+        "Scopus"
+      ],
       "doi": "10.1109/CoCoNet.2015.7411261",
       "cite": {
         "key": "james2015coconet",
@@ -577,8 +588,9 @@
       "venue": "IEEE INDICON 2015",
       "detail": "Jamia Millia Islamia, New Delhi, 17-20 December 2015, pp. 1-6",
       "tags": [
-    "IEEE Xplore",
-    "Scopus"],
+        "IEEE Xplore",
+        "Scopus"
+      ],
       "doi": "10.1109/INDICON.2015.7443469",
       "cite": {
         "key": "pe2015indicon",
